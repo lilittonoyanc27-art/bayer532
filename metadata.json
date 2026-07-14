@@ -1,0 +1,6 @@
+{
+  "name": "Սովորիր իսպաներեն բայերը",
+  "description": "Ինտերակտիվ հավելված իսպաներեն բայերի ուսուցման համար՝ հայերեն թարգմանությամբ, խաղերով և թեստերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
